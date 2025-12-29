@@ -1,0 +1,11 @@
+Assembly code for test program 2
+
+34: MOVZ X9, 0x1234, LSL 48
+38: MOVZ X8, 0x5678, LSL 32
+3c: ADD X9, X9, X8
+40: MOVZ X8, 0x9abc, LSL 16
+44: ADD X9, X9, X8
+48: MOVZ X8, 0xdef0, LSL 0
+4c: ADD X9, X9, X8
+50: STUR X9 [XZR, 0x28]
+54: LDUR X10 [XZR, 0x28]
